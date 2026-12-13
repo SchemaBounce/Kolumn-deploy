@@ -136,7 +136,7 @@ Migrations use structured operations (not raw SQL) validated by providers:
 | Operation | Description | Parameters |
 |-----------|-------------|------------|
 | `alter_column_type` | Change column data type | `table`, `column`, `from`, `to` |
-| `normalize_column` | Update values matching condition | `table`, `column`, `condition`, `value` |
+| `normalize_column` | Set `value` where `condition` holds (`!numeric`, `!empty`, `not_empty`, `is_null`, or none) | `table`, `column`, `condition`, `value` |
 | `add_column` | Add new column | `table`, `column`, `type`, `nullable`, `default` |
 | `drop_column` | Remove column | `table`, `column` |
 | `rename_column` | Rename column | `table`, `column`, `to` |

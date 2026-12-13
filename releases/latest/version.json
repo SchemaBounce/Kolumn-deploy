@@ -1,7 +1,7 @@
 {
-  "version": "0.1.139",
-  "tag": "v0.1.139",
-  "released": "2026-11-01T07:40:57Z",
+  "version": "0.1.141",
+  "tag": "v0.1.141",
+  "released": "2026-12-13T21:02:35Z",
   "platforms": [
     "linux-amd64", "linux-arm64",
     "darwin-amd64", "darwin-arm64",
